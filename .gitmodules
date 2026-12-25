@@ -1,9 +1,6 @@
 [submodule "libs/firstparty/audio_engine"]
 	path = libs/firstparty/audio_engine
 	url = https://github.com/minervarr/src_AudioEngine.git
-[submodule "libs/firstparty/regen_atlas"]
-	path = libs/firstparty/regen_atlas
-	url = https://github.com/minervarr/regen_atlas
 [submodule "libs/thirdparty/flac"]
 	path = libs/thirdparty/flac
 	url = https://github.com/xiph/flac
