@@ -48,7 +48,7 @@ android {
         main {
             java.srcDirs += [
                 // app_shell lives in the shared canvas checkout (T30). -PvkCanvasDir=... overrides.
-                "${(project.findProperty('vkCanvasDir') ?: new File(rootProject.projectDir, '../src_VkCanvasLbLaw').canonicalPath)}/app_shell/platform/android/java"
+                "${(project.findProperty('vkCanvasDir') ?: new File(rootProject.projectDir, '../src-vulkan-canvas-engine').canonicalPath)}/app_shell/platform/android/java"
             ]
         }
     }
