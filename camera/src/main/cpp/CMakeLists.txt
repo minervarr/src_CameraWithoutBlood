@@ -20,9 +20,9 @@ set(FIRSTPARTY_DIR ${LIBS_DIR}/firstparty)
 # inside this repo. Override with -DVK_CANVAS_DIR=... -DFONT_ENGINE_DIR=... -DVKC_DIR=...
 # Split layout: the engines are sibling repositories of this one (src_<Engine>).
 get_filename_component(SIBLING_ROOT "${CAMERA_ROOT}/.." ABSOLUTE)
-set(VK_CANVAS_DIR   "${SIBLING_ROOT}/src-vulkan-canvas-engine"   CACHE PATH "src-vulkan-canvas-engine checkout (shared)")
-set(FONT_ENGINE_DIR "${SIBLING_ROOT}/src-vulkan-font-engine" CACHE PATH "src-vulkan-font-engine checkout (shared)")
-set(VKC_DIR         "${SIBLING_ROOT}/src-vulkan-compute-engine"         CACHE PATH "src-vulkan-compute-engine checkout (shared, optional)")
+set(VK_CANVAS_DIR   "${SIBLING_ROOT}/src_VkCanvasLbLaw"   CACHE PATH "src_VkCanvasLbLaw checkout (shared)")
+set(FONT_ENGINE_DIR "${SIBLING_ROOT}/src_VulkanFontEngine" CACHE PATH "src_VulkanFontEngine checkout (shared)")
+set(VKC_DIR         "${SIBLING_ROOT}/src_VkCompute"         CACHE PATH "src_VkCompute checkout (shared, optional)")
 set(CANVAS_DIR     ${VK_CANVAS_DIR})
 set(AUDIO_DIR      ${FIRSTPARTY_DIR}/audio_engine)
 set(APP_SHELL_DIR  ${VK_CANVAS_DIR}/app_shell)   # part of the canvas repo now
