@@ -88,3 +88,8 @@ keystore.properties
 
 # Local helper binary, never versioned
 /git_wrapper
+
+# clangd-ready: compilation database links, cache and workspace config (never versioned)
+compile_commands.json
+.cache/
+.clangd
